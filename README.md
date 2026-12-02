@@ -51,7 +51,8 @@ class BlinkitProduct(models.Model):
 
 
 ## OUTPUT
-<img width="968" height="707" alt="image" src="https://github.com/user-attachments/assets/5fae22ad-94e9-4a82-ab8a-04ad2dbcc954" />
+<img width="1368" height="622" alt="Screenshot 2026-12-02 235623" src="https://github.com/user-attachments/assets/a681465f-b444-4c52-b02e-dea4334a8f6b" />
+
 
 
 
