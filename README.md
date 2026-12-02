@@ -1,13 +1,14 @@
 # Ex02 Django ORM Web Application
+## Name: Adithya RN
+## Reference No.: 26002545
 ## Date:24/11/2026
 
 ## AIM
-<<<<<<< HEAD
+HEAD
 To develop a Django application to store and retrieve data from a Car Inventory Database using Object Relational Mapping(ORM).
 =======
 To develop a Django Application to store and retrieve data from a E-Commerce Website Database for Amazon or Flipkart using Object Relational Mapping(ORM).
 
->>>>>>> 49ab6c469618e41b64e073d177567e5a4b1c7ff0
 
 ## ENTITY RELATIONSHIP DIAGRAM
 
@@ -62,8 +63,7 @@ admin.site.register(Car, CarAdmin)
 
 
 ## RESULT
-<<<<<<< HEAD
+HEAD
 Thus the program for creating car inventory database database using ORM hass been executed successfully
 =======
 Thus the program for creating E-commerce website database using ORM hass been executed successfully
->>>>>>> 49ab6c469618e41b64e073d177567e5a4b1c7ff0
