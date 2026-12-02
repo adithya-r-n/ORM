@@ -30,9 +30,8 @@ Execute Django admin and create details for 10 books
 
 ## PROGRAM
 ```
-### `models.py`
-```python
 from django.db import models
+
 
 class BlinkitProduct(models.Model):
     product_name = models.CharField(max_length=150)
@@ -42,14 +41,17 @@ class BlinkitProduct(models.Model):
     price = models.DecimalField(max_digits=8, decimal_places=2)
     in_stock = models.BooleanField(default=True)
 
+    class Meta:
+        verbose_name = "Blinkit Product"
+        verbose_name_plural = "Blinkit Products"
+
     def __str__(self):
         return f"{self.brand} - {self.product_name} ({self.weight_or_quantity})"
 ```
 
 
 ## OUTPUT
-![alt text](<Screenshot 2026-11-24 141423.png>)
-
+<img width="968" height="707" alt="image" src="https://github.com/user-attachments/assets/5fae22ad-94e9-4a82-ab8a-04ad2dbcc954" />
 
 
 
